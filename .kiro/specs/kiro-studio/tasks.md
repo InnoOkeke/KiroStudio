@@ -19,31 +19,31 @@ This implementation plan breaks down the Kiro Studio development into incrementa
   - **Property 8: File System Sync Consistency**
   - **Validates: Requirements 7.1, 7.2, 7.3**
 
-- [-] 2. Database Layer and File System Integration
+- [x] 2. Database Layer and File System Integration
   - [x] 2.1 Implement database schema and migrations
     - Create all tables from the design schema
     - Implement migration system for schema updates
     - Add database connection pooling and error handling
     - _Requirements: 10.5_
 
-  - [-] 2.2 Implement file system watcher service
+  - [x] 2.2 Implement file system watcher service
     - Create Chokidar-based file watcher for `.kiro/` directory
     - Implement event handlers for file changes
     - Add debouncing for rapid file changes
     - _Requirements: 7.4, 7.5_
 
-  - [ ] 2.3 Implement file system operations service
+  - [x] 2.3 Implement file system operations service
     - Create functions for reading/writing Kiro spec files
     - Implement directory creation with proper structure
     - Add file conflict detection and resolution
     - Parse Kiro-specific syntax including `#[[file:path]]` references
     - _Requirements: 7.1, 7.2, 7.3, 7.4, 7.5, 7.6_
 
-  - [ ] 2.4 Write property test for file system sync
+  - [x] 2.4 Write property test for file system sync
     - **Property 8: File System Sync Consistency**
     - **Validates: Requirements 7.1, 7.2, 7.3**
 
-  - [ ] 2.5 Write property test for auto-save idempotence
+  - [x] 2.5 Write property test for auto-save idempotence
     - **Property 9: Auto-Save Idempotence**
     - **Validates: Requirements 10.1**
 
